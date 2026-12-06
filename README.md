@@ -1,7 +1,22 @@
 
 # Hello, folks! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
-I am a passionate software engineer currently working as an employee at Cariad SE, a Volkswagen Group software company located in the Wolfsburg, Germany. My expertise lies in full-stack software development. I thrive on tackling complex problems and enjoy creating solutions that make a meaningful impact.
+Hi, I'm Maneesha, a software engineer at CARIAD SE in Wolfsburg, Germany. I enjoy building reliable identity and authentication systems. At CARIAD, I contribute to Volkswagen IdentityKit, which supports more than 20 million users, and work on OpenID Connect features and cloud migration.
+
+
+## Certifications
+
+- Certified Kubernetes Application Developer (CKAD) - The Linux Foundation (expires February 2028)
+- AWS Certified Developer - Associate - Amazon Web Services (expires May 2028)
+- AWS Certified Solutions Architect - Associate - Amazon Web Services (expires April 2028)
+- HashiCorp Certified: Terraform Associate (003) - HashiCorp (expires March 2027)
+- WSO2 Certified Identity Server Practitioner - V5 - Choreo Labs (September 2021)
+- WSO2 Certified Identity Server Developer - V5 - Choreo Labs (September 2021)
+
+## Education
+
+- MSc, Big Data Analytics - Robert Gordon University (2020-2023)
+- BSc (Hons), Computer Science and Engineering - University of Moratuwa (2015-2019)
 
 ## Connect With Me
 
